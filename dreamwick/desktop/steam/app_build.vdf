@@ -1,0 +1,13 @@
+// Replace 1000000 with your App ID, 1000001 and 1000002 with your Windows and Linux depot IDs.
+"AppBuild"
+{
+  "AppID" "1000000"
+  "Desc" "Dreamwick 0.1.0"
+  "ContentRoot" "../dist/"
+  "BuildOutput" "output/"
+  "Depots"
+  {
+    "1000001" { "FileMapping" { "LocalPath" "win32/*" "DepotPath" "." "recursive" "1" } }
+    "1000002" { "FileMapping" { "LocalPath" "linux/*" "DepotPath" "." "recursive" "1" } }
+  }
+}
